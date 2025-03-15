@@ -1,11 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 </head>
 <body>
-    
+    <header class="sticky top-0 z-10">
+        <section id="navication" class="bg-zinc-100 py-2">
+            
+            <nav class="flex justify-between m-4  w-10/12 mx-auto">
+                <div class="flex items-center">
+                <h3>English</h3>
+                <img class="w-5 h-5" src="image/logo.png" alt="">
+                <h4>জানালা</h4></div>
+                <div class="flex gap-5">
+                    <button id="faqbtn" class="flex py-2 items-center px-4 rounded-lg hover:bg-blue-700 hover:text-white border-blue-600 border">
+                        <img class="w-3 h-3" src="image/fa-circle-question.png" alt="">
+                        Faq
+                        </button>
+                    <button id="learnbtn" class="flex py-2 items-center px-4 rounded-lg hover:bg-blue-700 hover:text-white border-blue-600 border">
+                        <img src="image/fa-book-open.png" alt="">Learn</button>
+                    <button class="flex items-center px-4 rounded-lg hover:bg-blue-700 hover:text-white border-blue-600 border py-2">
+                        <img src="image/fa-arrow-right-from-bracket.png" alt="">Logout</button>
+                    
+                </div>
+            </nav>
+        </section>
+        
+    </header>
+
+    <section id="inputStudent" class="w-10/12 mx-auto mt-10 flex items-center justify-between">
+        <div>
+            <h4 class="font-bold text-3xl">
+               <span class="text-sky-500 "> English</span> is Easy!!
+            </h4>
+            <p class="text-xl py-3">
+                আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+            </p>
+            <div class="flex flex-col w-80 mt-6">
+                <input class="p-2 rounded-sm border border-slate-300" type="text" name="" id="name" placeholder="enter your name">
+                <input class="my-4 p-2 rounded-sm border border-slate-300" type="password" name="" id="password" placeholder="your password 123456">
+            <button class="btn bg-blue-700 text-white w-32" id="getStarted">
+                get started
+            </button>
+            </div>
+        </div>
+        <div>
+            <img src="image/hero-student.png" alt="">
+        </div>
+    </section>
+
+<!-- main section -->
+
+<main id="mainDisplayNone">
+    <!--  -->
+  
+    <!-- learn btn -->
+     <section id="learnscrol" class="flex flex-col justify-center items-center w-10/12 mx-auto">
+        <h4 class="text-center font-bold text-3xl my-20"><span class="text-sky-500">Let's</span> Learn Vocabularies</h4>
+        <div id="divbtn" class="flex justify-center items-center mb-16 gap-5">
+          
+        </div>
+        <div class="text-center bg-base-200 w-full py-10 rounded-lg">
+            <p class="text-xs pb-4">আপনি এখনো কোন Lesson Select করেন ন</p>
+            <h4 class="font-semibold text-2xl">একটি Lesson Select করুন।</h4>
+        </div>
+     </section>
+    <!-- faq btn -->
+    <section id="faqscrol" class="w-10/12 mx-auto mt-14">
+     <h4 class="text-center font-bold text-3xl mb-20">
+        <span class="text-sky-500">Frequently</span> Asked Questions
+     </h4>
+        <div class="collapse collapse-plus bg-base-200 border border-base-300 ">
+            <input type="radio" name="my-accordion-3" checked="checked" />
+            <div class="collapse-title font-semibold">1. what is the difference between var,let,and const ?</div>
+            <div class="collapse-content text-md font-light">dgdg</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200 border border-base-300 my-6">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">2. what is the difference between map(),foreach(),and filter()?</div>
+            <div class="collapse-content text-sm">ans</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">3. what are arrow functions,and how are they different from regular functions?</div>
+            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200 border border-base-300 my-6">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">4. how do javascript promise work ?</div>
+            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">5. how does closure work in javascript ?</div>
+            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+          </div>
+    </section>
+</main>
+
+
+    <!-- footer -->
+    <footer class="border-t-2 border-[#FFEBEB] pt-24 my-10 mt-36">
+<section class="flex justify-between w-10/12 mx-auto items-center">
+    <div>
+        <div class="flex items-center">
+            <h4 class="font-bold">English</h4>
+        <img class="w-5 h-5" src="image/logo.png" alt="logo">
+        <h5>জানালা</h5>
+        </div>
+        <p class="font-bold py-3">ইংরেজি শিখুন সহজে</p>
+        <p>Providing ED-Tech Applications since 2025</p>
+        </div>
+        <div>
+        <p>follow us</p>
+        <div class="flex gap-4 mt-3">
+            <img src="image/youtube-thumb.png" alt=""><img src="image/instagram-thumb.png" alt=""><img src="image/fb-thumb.png" alt="">
+        </div>
+        </div>
+</section>
+
+    </footer>
+    <!-- js link -->
+     <script src="exam.js"></script>
 </body>
 </html>
