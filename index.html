@@ -6,7 +6,11 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
+<style>
+    .hossena{
+        display: none;
+    }
+</style>
 </head>
 <body>
     <header class="sticky top-0 z-10">
@@ -69,6 +73,9 @@
         <section id="btnlesson" class="grid grid-cols-3 gap-3 my-8 bg-base-200 w-10/12">
             
         </section>
+        <div id="history-detail" class="fixed top-56 bottom-0 z-10 hidden">
+
+        </div>
         <div id="nonebtn" class="text-center bg-base-200 w-full py-10 rounded-lg">
             <p class="text-xs pb-4">আপনি এখনো কোন Lesson Select করেন ন</p>
             <h4 class="font-semibold text-2xl">একটি Lesson Select করুন।</h4>
@@ -78,6 +85,7 @@
             <p class="font-xs py-3 text-center">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
             <h5 class="font-bold text-xl text-center">নেক্সট Lesson এ যান</h5>
         </div>
+        
      </section>
     <!-- faq btn -->
     <section id="faqscrol" class="w-10/12 mx-auto mt-14">
@@ -113,6 +121,7 @@
 
 
 </main>
+
 
 
     <!-- footer -->
