@@ -2,7 +2,7 @@
 const navication = document.getElementById("navication");
 navication.style.display = "none";
 const mainDisplayNone = document.getElementById("mainDisplayNone");
-// mainDisplayNone.style.display = "none";
+mainDisplayNone.style.display = "none";
 const aleartlesson =document.getElementById('aleartlesson')
 aleartlesson.style.display='none'
 
